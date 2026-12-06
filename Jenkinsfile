@@ -16,9 +16,9 @@ pipeline {
 
         stage('Docker Check') {
             steps {
-                sh 'which docker'
-                sh 'docker --version'
-                sh 'docker ps'
+                bat 'which docker'
+                bat 'docker --version'
+                bat 'docker ps'
             }
         }
 
